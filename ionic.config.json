@@ -1,0 +1,7 @@
+{
+  "name": "photoGalleryApp",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
