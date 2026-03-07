@@ -54,8 +54,6 @@ export class PhotoService {
   }
 
   private async capturePhoto(): Promise<Photo | null> {
-    // Native (Android/iOS): MUST be CameraSource.Camera.
-    // Browser (ionic serve): CameraSource.Camera can throw; fall back to Prompt.
     const cameraOptions = {
       quality: 90,
       allowEditing: false,
